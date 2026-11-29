@@ -78,6 +78,7 @@ def page(title, desc, path, body, crumbs=None, jsonld=None):
 <link rel="canonical" href="{esc(url)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{esc(url)}">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0d2b26"><link rel="stylesheet" href="{root}style.css">{ld}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6432452456853918" crossorigin="anonymous"></script>
 </head><body><header><a class="logo" href="{root}">💊 {SITE}</a></header><main>
 {ch}{body}
 <p class="warn">⚠️ 영업시간은 약국 사정으로 바뀔 수 있습니다. 방문 전 꼭 전화로 확인하세요. 응급 상황은 바로 119.</p>
@@ -185,7 +186,7 @@ def main():
     write("about.html", page("사이트 소개 | "+SITE, "휴일·심야 약국 찾기 사이트 소개와 데이터 출처.", "about.html", about, [("홈","./"),("소개",None)])); urls.append("about.html")
     priv = """<h1>개인정보처리방침</h1><p>시행일: 2026-11-29</p><h2>1. 수집하는 개인정보</h2><p>회원가입·문의 양식이 없으며 개인정보를 직접 수집하지 않습니다.</p>
 <h2>2. 호스팅과 접속기록</h2><p>사이트는 GitHub Pages(GitHub, Inc.)에서 제공되며, GitHub는 보안 목적으로 방문자 IP 주소 등 접속기록을 처리할 수 있습니다.</p>
-<h2>3. 쿠키와 광고</h2><p>현재 쿠키나 분석·광고 도구를 사용하지 않습니다. 향후 Google AdSense 등 광고를 게재하면 Google을 포함한 제3자 공급업체가 쿠키를 사용해 이 사이트 및 다른 사이트 방문 기록을 바탕으로 광고를 게재할 수 있으며, 이용자는 <a href="https://adssettings.google.com/" rel="nofollow">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 도입 전 이 방침을 먼저 고지합니다.</p>
+<h2>3. 쿠키와 광고</h2><p>이 사이트는 Google AdSense 광고를 게재합니다(또는 게재를 준비 중입니다). Google을 포함한 제3자 공급업체는 쿠키를 사용해 이용자의 이 사이트 및 다른 사이트 방문 기록을 바탕으로 광고를 게재합니다. Google은 광고 쿠키를 사용해 이용자의 사이트 방문 기록을 바탕으로 Google과 파트너가 광고를 게재할 수 있도록 합니다. 이용자는 <a href="https://adssettings.google.com/" rel="nofollow">Google 광고 설정</a>에서 맞춤 광고를 해제하거나, <a href="https://www.aboutads.info/" rel="nofollow">www.aboutads.info</a>에서 제3자 공급업체의 맞춤 광고 쿠키를 해제할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="nofollow">Google 광고 정책</a>을 참고하세요. 이 사이트는 별도의 분석 도구를 사용하지 않습니다.</p>
 <h2>4. 문의</h2><p>github.com/kimgemji/yakguk 의 Issues를 이용해 주세요.</p>"""
     write("privacy.html", page("개인정보처리방침 | "+SITE, "휴일·심야 약국 찾기 개인정보처리방침.", "privacy.html", priv, [("홈","./"),("개인정보처리방침",None)])); urls.append("privacy.html")
     nf = page("페이지를 찾을 수 없습니다 | "+SITE, "요청한 페이지가 없습니다.", "404.html", '<h1>페이지를 찾을 수 없습니다</h1><p><a class="btn" href="/yakguk/">처음으로</a></p>')
